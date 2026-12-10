@@ -5,6 +5,7 @@ My personal agent skills.
 | Skill | What it does |
 |---|---|
 | [batch-tasks](batch-tasks/SKILL.md) | Work through a list of tasks one at a time, each planned and implemented in a fresh-context subagent with one commit per item. |
+| [be-creative](be-creative/SKILL.md) | Break out of AI-default templates on creative work (award-level websites, original short videos, new product concepts): research-backed operators and anti-cliché checks, scored as Originality × Effectiveness × Surprise. |
 | [fast-browser](fast-browser/SKILL.md) | Scan X and LinkedIn feeds fast: one in-page script scrolls, dedupes and extracts N posts as JSON through Claude in Chrome, so the model only decides and drafts instead of taking screenshots step by step. |
 | [git-branch-commit-pr](git-branch-commit-pr/SKILL.md) | Ship uncommitted changes end to end: branch, scan for secrets, commit, push and open a PR with `gh`, with safe handling of hooks, forks and existing PRs. |
 | [impossible-site](impossible-site/SKILL.md) | Build award-level, cinematic websites that feel impossible: one signature idea per surface, generated stills and clips used as scrub sources (never as final effect or text), scroll and pointer-scrubbed footage, a WebGL/shader pass, and a mandatory screenshot-and-fix loop. |
